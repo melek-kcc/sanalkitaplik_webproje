@@ -1,12 +1,16 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/stil.css">
-    <title>Sanal Kitaplığın - Kategoriler</title>
+    <title>Sanal Kitaplık - Kategoriler</title>
 </head>
 <body>
-    <header> <!--menu-->
-        <img src="image/logo.png" alt="Sanal Kitapligin Logo" width="100">
+
+    <header>
+        <img src="image/logo.png" alt="Sanal Kitaplık Logo" width="100">
         <h1>Kategoriler</h1>
         <nav>
             <ul>
@@ -21,122 +25,180 @@
 
     <main>
 
-        <section id="roman">
-            <h2>ROMAN/KLASİK</h2>
+        <h2 class="sayfa-baslik">Kitap Koleksiyonunu Keşfet</h2>
+        <p class="sayfa-aciklama">
+            Farklı türlerdeki kitapları inceleyebilir ve favorilerine ekleyebilirsin.
+        </p>
 
-            <table>
-                <tr>
-                    <td rowspan="3" style="width: 140px; text-align: center;"><img src="image/kitap/sucveceza.jpeg" width="120"></td>
-                    <td colspan="2" class="tbaslik"><h3>Suç ve Ceza</h3></td>
-                </tr>
-                <tr>
-                    <td style="text-align: center;"><a href="yazarlar.html#dostoyevski">Fyodor Dostoyevski</a></td>
-                    <td style="text-align: center;">1970 yapımı <i>Kulidzhanov</i> adlı uyarlaması vardır.</td>
-                </tr>
-                <tr><td colspan="2">Ahlak, vicdan ve pişmanlık temalarını işleyen psikolojik roman klasiği.</td></tr>
-            </table><br><br>
+        <!-- ROMAN / KLASİK -->
+        <section class="kitap-kategori" id="roman">
+            <h2>Roman / Klasik</h2>
+            <button class="kategori-toggle">Kitapları Gizle</button>
+            <div class="kitap-kartlari">
 
-            <table>
-                <tr>
-                    <td rowspan="3" style="width: 140px; text-align: center;"><img src="image/kitap/kurkmanto.jpeg" width="120"></td>
-                    <td colspan="2" class="tbaslik"><h3>Kürk Mantolu Madonna</h3></td>
-                </tr>
-                <tr>
-                    <td colspan="2" style="text-align: center;"><a href="yazarlar.html#sabahattin-ali">Sabahattin Ali</a></td>
-                </tr>
-                <tr><td colspan="2">Raif Efendi ile Maria Puder arasındaki derin ve hüzünlü aşkı konu alır.</td></tr>
-            </table><br><br>
+                <article class="kitap-karti">
+                    <img src="image/kitap/sucveceza.jpeg" alt="Suç ve Ceza kitabı">
+                    <div class="kitap-bilgi">
+                        <h3>Suç ve Ceza</h3>
+                        <p class="kitap-yazar">
+                            <a href="yazarlar.html#dostoyevski">Fyodor Dostoyevski</a>
+                        </p>
+                        <p>Ahlak, vicdan ve pişmanlık temalarını işleyen psikolojik roman klasiği.</p>
+                        <p class="film-bilgisi">
+                            1970 yapımı <i>Kulidzhanov</i> adlı uyarlaması vardır.
+                        </p>
+                        <button class="favori-ekle" data-kitap="Suç ve Ceza">
+                            Favorilere ekle
+                        </button>
+                    </div>
+                </article>
 
-            <table>
-                <tr>
-                    <td rowspan="3" style="width: 140px; text-align: center;"><img src="image/kitap/sekerpor.jpeg" width="120"></td>
-                    <td colspan="2" class="tbaslik"><h3>Şeker Portakalı</h3></td>
-                </tr>
-                <tr>
-                    <td style="text-align: center;">José Mauro de Vasconcelos</td>
-                    <td style="text-align: center;">2012 yapımı <i>Meu Pé de Laranja Lima</i> adlı uyarlaması vardır.<br><a href="https://www.youtube.com/watch?v=Eyy4UAH59jM" target="_blank">İzlemek için tıklayın.</a></td>
-                </tr>
-                <tr><td colspan="2">Zezé adlı küçük bir çocuğun hayal gücü ve acılarla dolu dünyası.</td></tr>
-            </table>
+                <article class="kitap-karti">
+                    <img src="image/kitap/kurkmanto.jpeg" alt="Kürk Mantolu Madonna kitabı">
+                    <div class="kitap-bilgi">
+                        <h3>Kürk Mantolu Madonna</h3>
+                        <p class="kitap-yazar">
+                            <a href="yazarlar.html#sabahattin-ali">Sabahattin Ali</a>
+                        </p>
+                        <p>Raif Efendi ile Maria Puder arasındaki derin ve hüzünlü aşkı konu alır.</p>
+                        <button class="favori-ekle" data-kitap="Kürk Mantolu Madonna">
+                            Favorilere ekle
+                        </button>
+                    </div>
+                </article>
+
+                <article class="kitap-karti">
+                    <img src="image/kitap/sekerpor.jpeg" alt="Şeker Portakalı kitabı">
+                    <div class="kitap-bilgi">
+                        <h3>Şeker Portakalı</h3>
+                        <p class="kitap-yazar">José Mauro de Vasconcelos</p>
+                        <p>Zezé adlı küçük bir çocuğun hayal gücü ve acılarla dolu dünyasını anlatır.</p>
+                        <p class="film-bilgisi">
+                            2012 yapımı <i>Meu Pé de Laranja Lima</i> adlı uyarlaması vardır.
+                            <br>
+                            <a href="https://www.youtube.com/watch?v=Eyy4UAH59jM" target="_blank">
+                                İzlemek için tıklayın.
+                            </a>
+                        </p>
+                        <button class="favori-ekle" data-kitap="Şeker Portakalı">
+                            Favorilere ekle
+                        </button>
+                    </div>
+                </article>
+
+            </div>
         </section>
 
-        <br><br>
+        <!-- BİLİM KURGU / DİSTOPYA -->
+        <section class="kitap-kategori" id="bilimkurgu">
+            <h2>Bilim Kurgu / Distopya</h2>
+            <button class="kategori-toggle">Kitapları Gizle</button>
+            <div class="kitap-kartlari">
 
-        <section id="bilimkurgu">
-            <h2>BİLİM KURGU/DİSTOPYA</h2>
+                <article class="kitap-karti">
+                    <img src="image/kitap/fahrenheit.jpeg" alt="Fahrenheit 451 kitabı">
+                    <div class="kitap-bilgi">
+                        <h3>Fahrenheit 451</h3>
+                        <p class="kitap-yazar">Ray Bradbury</p>
+                        <p>Kitapların yasaklandığı ve itfaiyecilerin kitap yaktığı bir geleceği anlatır.</p>
+                        <button class="favori-ekle" data-kitap="Fahrenheit 451">
+                            Favorilere ekle
+                        </button>
+                    </div>
+                </article>
 
-            <table>
-                <tr>
-                    <td rowspan="3" style="width: 140px; text-align: center;"><img src="image/kitap/fahrenheit.jpeg" width="120"></td>
-                    <td colspan="2" class="tbaslik"><h3>Fahrenheit 451</h3></td>
-                </tr>
-                <tr>
-                    <td colspan="2" style="text-align: center;">Ray Bradbury</td>
-                </tr>
-                <tr><td colspan="2">Kitapların yasaklandığı ve itfaiyecilerin kitap yaktığı bir gelecek.</td></tr>
-            </table><br><br>
+                <article class="kitap-karti">
+                    <img src="image/kitap/dune.jpeg" alt="Dune kitabı">
+                    <div class="kitap-bilgi">
+                        <h3>Dune</h3>
+                        <p class="kitap-yazar">
+                            <a href="yazarlar.html#frank-herbert">Frank Herbert</a>
+                        </p>
+                        <p>Arrakis gezegenindeki politik güç mücadelelerini ve Paul Atreides'in hikayesini anlatır.</p>
+                        <p class="film-bilgisi">
+                            2021 yapımı <i>Dune: Part One</i> adlı uyarlaması vardır.
+                            <br>
+                            <a href="https://www.youtube.com/watch?v=SI_6CR-xcVI" target="_blank">
+                                İzlemek için tıklayın.
+                            </a>
+                        </p>
+                        <button class="favori-ekle" data-kitap="Dune">
+                            Favorilere ekle
+                        </button>
+                    </div>
+                </article>
 
-            <table>
-                <tr>
-                    <td rowspan="3" style="width: 140px; text-align: center;"><img src="image/kitap/dune.jpeg" width="120"></td>
-                    <td colspan="2" class="tbaslik"><h3>Dune</h3></td>
-                </tr>
-                <tr>
-                    <td style="text-align: center;"><a href="yazarlar.html#frank-herbert">Frank Herbert</a></td>
-                    <td style="text-align: center;">2021 yapımı <i>Dune: Part One</i> adlı uyarlaması vardır.<br><a href="https://www.youtube.com/watch?v=SI_6CR-xcVI" target="_blank">İzlemek için tıklayın.</a></td>
-                </tr>
-                <tr><td colspan="2">Arrakis gezegenindeki politik güç mücadelelerini ve Paul Atreides'in hikayesini anlatır.</td></tr>
-            </table><br><br>
+                <article class="kitap-karti">
+                    <img src="image/kitap/1984.jpeg" alt="1984 kitabı">
+                    <div class="kitap-bilgi">
+                        <h3>1984</h3>
+                        <p class="kitap-yazar">
+                            <a href="yazarlar.html#orwell">George Orwell</a>
+                        </p>
+                        <p>Büyük Birader'in her şeyi gözetlediği baskıcı bir distopya dünyasını anlatır.</p>
+                        <p class="film-bilgisi">
+                            1984 yapımı <i>Nineteen Eighty-Four</i> adlı uyarlaması vardır.
+                            <br>
+                            <a href="https://www.youtube.com/watch?v=eOpelcVI338" target="_blank">
+                                İzlemek için tıklayın.
+                            </a>
+                        </p>
+                        <button class="favori-ekle" data-kitap="1984">
+                            Favorilere ekle
+                        </button>
+                    </div>
+                </article>
 
-            <table>
-                <tr>
-                    <td rowspan="3" style="width: 140px; text-align: center;"><img src="image/kitap/1984.jpeg" width="120"></td>
-                    <td colspan="2" class="tbaslik"><h3>1984</h3></td>
-                </tr>
-                <tr>
-                    <td style="text-align: center;"><a href="yazarlar.html#orwell">George Orwell</a></td>
-                    <td style="text-align: center;">1984 yapımı <i>Nineteen Eighty-Four</i> adlı uyarlaması vardır.<br><a href="https://www.youtube.com/watch?v=eOpelcVI338" target="_blank">İzlemek için tıklayın.</a></td>
-                </tr>
-                <tr><td colspan="2">Büyük Birader'in her şeyi gözetlediği baskıcı bir distopya dünyası.</td></tr>
-            </table>
+            </div>
         </section>
 
-        <br><br>
+        <!-- TARİH VE GİZEM -->
+        <section class="kitap-kategori" id="tarih">
+            <h2>Tarih ve Gizem</h2>
+            <button class="kategori-toggle">Kitapları Gizle</button>
+            <div class="kitap-kartlari">
 
-        <section id="tarih">
-            <h2>TARİH VE GİZEM</h2>
+                <article class="kitap-karti">
+                    <img src="image/kitap/Da Vinci Şifresi.jpeg" alt="Da Vinci Şifresi kitabı">
+                    <div class="kitap-bilgi">
+                        <h3>Da Vinci Şifresi</h3>
+                        <p class="kitap-yazar">Dan Brown</p>
+                        <p>Simgebilimci Robert Langdon'ın Paris'te başlayan gizemli cinayeti çözme macerasını anlatır.</p>
+                        <p class="film-bilgisi">
+                            2006 yapımı <i>The Da Vinci Code</i> adlı uyarlaması vardır.
+                            <br>
+                            <a href="https://www.youtube.com/watch?v=MX_S1JqZI8g" target="_blank">
+                                İzlemek için tıklayın.
+                            </a>
+                        </p>
+                        <button class="favori-ekle" data-kitap="Da Vinci Şifresi">
+                            Favorilere ekle
+                        </button>
+                    </div>
+                </article>
 
-            <table>
-                <tr>
-                    <td rowspan="3" style="width: 140px; text-align: center;"><img src="image/kitap/Da Vinci Şifresi.jpeg" width="120"></td>
-                    <td colspan="2" class="tbaslik"><h3>Da Vinci Şifresi</h3></td>
-                </tr>
-                <tr>
-                    <td style="text-align: center;">Dan Brown</td>
-                    <td style="text-align: center;">2006 yapımı <i>The Da Vinci Code</i> adlı uyarlaması vardır.<br><a href="https://www.youtube.com/watch?v=MX_S1JqZI8g" target="_blank">İzlemek için tıklayın.</a></td>
-                </tr>
-                <tr><td colspan="2" style="text-align: center;">Simgebilimci Robert Langdon'ın Paris'te başlayan gizemli cinayeti çözme macerası.</td></tr>
-            </table><br><br>
+                <article class="kitap-karti">
+                    <img src="image/kitap/semerkant.jpeg" alt="Semerkant kitabı">
+                    <div class="kitap-bilgi">
+                        <h3>Semerkant</h3>
+                        <p class="kitap-yazar">
+                            <a href="yazarlar.html#amin-maalouf">Amin Maalouf</a>
+                        </p>
+                        <p>Ömer Hayyam’ın Rubaiyat el yazmasının tarihi serüvenini ve Doğu dünyasını anlatır.</p>
+                        <button class="favori-ekle" data-kitap="Semerkant">
+                            Favorilere ekle
+                        </button>
+                    </div>
+                </article>
 
-            <table>
-                <tr>
-                    <td rowspan="3" style="width: 140px; text-align: center;"><img src="image/kitap/semerkant.jpeg" width="120"></td>
-                    <td colspan="2" class="tbaslik"><h3>Semerkant</h3></td>
-                </tr>
-                <tr>
-                    <td colspan="2" style="text-align: center;"><a href="yazarlar.html#amin-maalouf">Amin Maalouf</a></td>
-                </tr>
-                <tr><td colspan="2">Ömer Hayyam’ın Rubaiyat el yazmasının tarihi serüveni ve Doğu dünyası.</td></tr>
-            </table>
+            </div>
         </section>
 
     </main>
 
-    <br><br>
-
     <footer>
         <p>&copy; 2026 Sanal Kitaplık &middot; Melek Keçeci</p>
     </footer>
-    
+    <script src="js/script.js"></script>
 </body>
 </html>

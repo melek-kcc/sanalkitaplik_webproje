@@ -1,17 +1,22 @@
-*{
+
+* {
     box-sizing: border-box;
 }
 
+/* RENK PALETİ */
+
 :root {
-    --ana-renk: #2c221e;     
-    --vurgu-renk: #b45309;   
-    --baglanti-renk: #9a3412;
-    --zemin: #f5f2eb;        
-    --metin: #44403c;        
-    --kenar: #d7ccc8;        
+    --ana-renk: #5C836E;
+    --vurgu-renk: #799E8A;
+    --baglanti-renk: #456956;
+    --zemin: #F5F8F6;
+    --metin: #29362F;
+    --kenar: #DCE5E0;
 }
 
-body{
+/* GENEL TASARIM */
+
+body {
     font-family: "Segoe UI", Arial, sans-serif;
     font-size: 0.9rem;
     line-height: 1.5;
@@ -19,33 +24,114 @@ body{
     background-color: var(--zemin);
 }
 
-h1,h2{
+h1, h2 {
     color: var(--ana-renk);
     font-size: 1.6rem;
 }
 
-a{
+a {
     color: var(--baglanti-renk);
     text-decoration: none;
 }
 
-a:hover{
+a:hover {
     color: var(--vurgu-renk);
 }
 
-footer {
-  text-align: center;
-  font-size: 0.8rem;
+li {
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
+
+footer {
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+/* HEADER VE MENÜ */
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 24px;
+    background-color: var(--ana-renk);
+    border-radius: 6px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: white;
+}
+
+nav {
+    margin-left: auto;
+}
+
+nav ul {
+    display: flex;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: white;
+}
+
+nav a:hover {
+    background-color: var(--baglanti-renk);
+    color: #F5F7F9;
+}
+
+/* ANA ALAN */
 
 main {
     max-width: 1300px;
     margin: 24px auto;
     padding: 24px;
-    border-radius: 8px; 
-    background-color: #e6dfd1;
+    background-color: #EAE5D9;
     border-radius: 12px;
 }
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: #FAF8F2;
+    border: 1px solid var(--kenar);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 32px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+section h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 1.4rem;
+}
+
+/* SAYFA BAŞLIKLARI */
+
+.sayfa-baslik {
+    text-align: center;
+    color: var(--ana-renk);
+    margin-bottom: 8px;
+}
+
+.sayfa-aciklama {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* TABLOLAR */
 
 table {
     width: 100%;
@@ -69,80 +155,15 @@ th {
     color: white;
 }
 
-.tbaslik{
-    background-color: #f5efe6;
+.tbaslik {
+    background-color: #F5EFE6;
 }
 
-
-/* Menü Tasarımı */
-
-header {
-    display: flex; /*flexbox duzeni*/
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px; /* kutuların birbirine yapismasini engeller*/
-    padding: 12px 24px;
-    background-color: #4a778c; /*sitenin paletine uygun, şık ve uyumlu bir mavi tonu */
-    border-radius: 6px;
+.tablo-kutu {
+    overflow-x: auto;
 }
 
-header h1{
-    margin: 0;
-    font-size: 1.5rem;
-    color: white;
-}
-
-nav{
-    margin-left: auto; 
-}
-
-nav ul{
-    display: flex; /*liste elemanlarini yan yana dizer*/
-    gap: 8px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-nav a{
-    display: block;
-    padding: 8px 14px;
-    border-radius: 6px;
-    color: white;
-    text-decoration: none;
-}
-
-nav a:hover{
-    background-color: #2c5263; 
-    color: white;
-}
-
-/* Sectionlari flexbox kutularına donusturme */
-section {
-    display: flex;
-    flex-direction: column; /* icindeki tabloları alt alta duzenli bir sekilde dizer */
-    gap: 16px; 
-    background-color: #f5efe6; /* kutunun arkaplani */
-    border: 1px solid var(--kenar);
-    border-radius: 12px;
-    padding: 24px;
-    margin-bottom: 32px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
-}
-
-section h2 {
-    margin-top: 0;
-    margin-bottom: 8px;
-    font-size: 1.4rem;
-}
-
-li{
-    list-style: none; /* madde işaretlerini kaldirir */
-    padding: 0;
-    margin: 0;
-}
-
-/*Oneri formu flexbox duzenlemeler*/
+/* ÖNERİ FORMU */
 
 .oneri-formu p {
     margin-bottom: 14px;
@@ -168,7 +189,240 @@ li{
     min-height: 90px;
 }
 
-/*medya sorgulari*/
+/* YAZARLAR SAYFASI */
+
+.yazarlar-kapsayici {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.yazar-karti {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 22px;
+    margin: 0;
+    background-color: #FAF8F2;
+    border: 1px solid var(--kenar);
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.yazar-karti:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 14px rgba(38, 61, 53, 0.12);
+}
+
+.yazar-karti img {
+    width: 145px;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.yazar-bilgi {
+    width: 100%;
+}
+
+.yazar-bilgi h2 {
+    text-align: center;
+    margin: 5px 0;
+}
+
+.yasam-tarihi {
+    text-align: center;
+    color: var(--baglanti-renk);
+    font-weight: bold;
+}
+
+.yazar-bilgi h3 {
+    color: var(--ana-renk);
+}
+
+.yazar-bilgi ul {
+    padding-left: 20px;
+}
+
+.yazar-bilgi li {
+    list-style: disc;
+    margin-bottom: 5px;
+}
+
+/* KATEGORİLER SAYFASI */
+
+.kitap-kategori h2 {
+    border-bottom: 2px solid var(--vurgu-renk);
+    padding-bottom: 10px;
+}
+
+.kitap-kartlari {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.kitap-karti {
+    display: flex;
+    flex-direction: column;
+    background-color: #FAF8F2;
+    border: 1px solid var(--kenar);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.kitap-karti:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 14px rgba(38, 61, 53, 0.12);
+}
+
+.kitap-karti img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    padding: 15px;
+    background-color: #F1EDE3;
+}
+
+.kitap-bilgi {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 18px;
+    gap: 10px;
+}
+
+.kitap-bilgi h3 {
+    color: var(--ana-renk);
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+.kitap-bilgi p {
+    margin: 0;
+}
+
+.kitap-yazar {
+    color: var(--baglanti-renk);
+    font-weight: bold;
+}
+
+.film-bilgisi {
+    font-size: 0.85rem;
+}
+
+.favori-ekle {
+    margin-top: auto;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--ana-renk);
+    color: white;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.favori-ekle:hover {
+    background-color: var(--baglanti-renk);
+}
+
+/* ANASAYFA KARTLARI */
+
+.anasayfa-kartlari {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    margin: 30px 0;
+}
+
+.anasayfa-kart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px 18px;
+    background-color: #FAF8F2;
+    border: 1px solid var(--kenar);
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.anasayfa-kart:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.10);
+}
+
+.anasayfa-kart img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.anasayfa-kart h3 {
+    color: var(--ana-renk);
+    margin: 8px 0;
+    font-size: 1.1rem;
+}
+
+.anasayfa-kart p {
+    flex-grow: 1;
+    margin: 8px 0 18px;
+}
+
+.anasayfa-kart a {
+    display: inline-block;
+    padding: 9px 16px;
+    background-color: var(--ana-renk);
+    color: white;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.anasayfa-kart a:hover {
+    background-color: var(--baglanti-renk);
+    color: white;
+}
+
+/* KATEGORİ AÇMA-KAPAMA BUTONU */
+
+.kategori-toggle {
+    padding: 8px 16px;
+    margin: 10px 0 20px;
+    background-color: var(--ana-renk);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.kategori-toggle:hover {
+    background-color: var(--baglanti-renk);
+}
+
+/* RESPONSIVE TASARIM */
+
+@media (max-width: 900px) {
+    .anasayfa-kartlari {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 850px) {
+    .kitap-kartlari {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 750px) {
+    .yazarlar-kapsayici {
+        grid-template-columns: 1fr;
+    }
+}
 
 @media (max-width: 600px) {
     header {
@@ -188,8 +442,9 @@ li{
         margin: 12px;
         padding: 16px;
     }
-}
 
-.tablo-kutu {
-    overflow-x: auto;
+    .kitap-kartlari,
+    .anasayfa-kartlari {
+        grid-template-columns: 1fr;
+    }
 }

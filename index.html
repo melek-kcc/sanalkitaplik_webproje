@@ -1,13 +1,20 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanal Kitaplık</title>
     <link rel="stylesheet" href="css/stil.css">
-    <title>Sanal Kitaplığın</title>
 </head>
+
 <body>
+
     <header>
-        <img src="image/logo.png" alt="Sanal Kitapligin Logo" width="100">
+        <img src="image/logo.png" alt="Sanal Kitaplık Logo" width="100">
+
         <h1>Sanal Kitaplık</h1>
+
         <nav>
             <ul>
                 <li><a href="index.html">Anasayfa</a></li>
@@ -18,30 +25,57 @@
             </ul>
         </nav>
     </header>
+
     <main>
+        
         <section id="tanitim">
             <h2>Sanal Kitaplığına Hoşgeldin!</h2>
-            <p>İstediğin <a href="kategoriler.html">kategoride</a>, 
-            istediğin<a href="yazarlar.html"> yazarların</a> kitaplarına <strong> anında</strong> ulaş!</p>
+
+            <p id="tanitim-mesaji">
+                İstediğin <a href="kategoriler.html">kategoride</a>,
+                istediğin <a href="yazarlar.html">yazarların</a>
+                kitaplarına <strong>anında</strong> ulaş!
+            </p>
         </section>
 
-        <section id="menu">
-            <table border="0">
-                <tr>
-                    <td style="text-align: center;" >
-                        <a href="kategoriler.html" id="kitap"><img src="image/1.png" width="100"><br>Kitap Kategorileri</a>
-                    </td>
-                    <td style="text-align: center;"><a href="yazarlar.html"><img src="image/2.png" width="100"><br>Yazarlar</a></td>
-                    <td style="text-align: center;"><a href="favori.html"><img src="image/3.png" width="100"><br>Favori Listesi</a></td>
-                    <td style="text-align: center;"><a href="hakkimizda.html"><img src="image/4.png" width="100"><br>Hakkımızda</a></td>
-                </tr>
-            
-            </table>
-        </section>
+
+        <div class="anasayfa-kartlari">
+
+            <article class="anasayfa-kart">
+                <img src="image/1.png" alt="Kitap Kategorileri">
+                <h3>Kitap Kategorileri</h3>
+                <p>Farklı türlerdeki kitapları keşfet ve yeni kitaplarla tanış.</p>
+                <a href="kategoriler.html">Kitapları Keşfet</a>
+            </article>
+
+            <article class="anasayfa-kart">
+                <img src="image/2.png" alt="Yazarlar">
+                <h3>Yazarlar</h3>
+                <p>Sevilen yazarları tanı ve eserleri hakkında bilgi edin.</p>
+                <a href="yazarlar.html">Yazarları Tanı</a>
+            </article>
+
+            <article class="anasayfa-kart">
+                <img src="image/3.png" alt="Favori Listesi">
+                <h3>Favori Listesi</h3>
+                <p>Beğendiğin kitapları bir araya getir.</p>
+                <a href="favori.html">Favorilerime Git</a>
+            </article>
+
+            <article class="anasayfa-kart">
+                <img src="image/4.png" alt="Hakkımızda">
+                <h3>Hakkımızda</h3>
+                <p>Sanal Kitaplık projesini daha yakından tanı.</p>
+                <a href="hakkimizda.html">Bizi Tanı</a>
+            </article>
+
+        </div>
+
     </main>
-    <footer>
-        <p>&copy; 2026 Sanal Kitaplık &middot; Melek Keçeci</p>
-    </footer>
 
+    <footer>
+        <p>&copy; 2026 Sanal Kitaplık · Melek Keçeci</p>
+    </footer>
+    <script src="js/script.js"></script>
 </body>
 </html>
