@@ -32,25 +32,29 @@
         </section>
         <section>
             <h3>Öneri ve İstek Formu</h3>
-            <form method="get" class="oneri-formu">
+            <form method="post"
+            class="oneri-formu"
+            action="https://docs.google.com/forms/d/e/1FAIpQLSchm5EqgTzDL3gvK8KQVcEymf27zDw3V5YF8pSGXwfciEkLxA/formResponse"
+            target="google-form-iframe">
             <p>
                 <label for="ad">Ad</label><br>
-                <input type="text" id="ad" name="ad" placeholder="Örn. Melek">
+                <input type="text" id="ad" name="entry.1400595837">
             </p>
             <p>
                 <label for="soyad">Soyad</label><br>
-                <input type="text" id="soyad" name="soyad" placeholder="Örn. Keçeci">
+                <input type="text" id="soyad" name="entry.578986206">
             </p>
             <p>
                 <label for="email">Mail adresi</label><br>
-                <input type="email" id="email" name="email" placeholder="ornek@mail.com">
+                <input type="email" id="email" name="entry.1052382583">
             </p>
             <p>
                 <label for="oneri">Öneri ve İstek</label><br>
-                <textarea name="oneri" id="oneri" placeholder="Öneri veya isteğini yaz..."></textarea>
+                <textarea id="oneri" name="entry.574699057"></textarea>
             </p>
             <button type="submit">Kaydet</button>
             </form>
+            <iframe name="google-form-iframe" style="display:none;"></iframe>
         </section>
     </main>
 
